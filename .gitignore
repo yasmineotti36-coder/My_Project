@@ -1,0 +1,4 @@
+Config/dev.ini
+Config/prod.ini
+Logs/
+*.log
